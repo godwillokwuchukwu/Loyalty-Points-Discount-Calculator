@@ -1,0 +1,12 @@
+2026-08-16 18:28:18 | WARNING | Unknown promo code 'FAKECODE' - ignored
+2026-08-16 18:28:18 | INFO | amount=200.00 category=electronics promos_applied=['SAVE10', 'VIP15'] promos_ignored=['FAKECODE'] total_discount=30.00% discount_amount=60.00 final_amount=140.00
+2026-08-17 01:37:23 | WARNING | Unknown promo code 'FAKECODE' - ignored
+2026-08-17 01:37:23 | INFO | amount=200.00 category=electronics promos_applied=['SAVE10', 'VIP15'] promos_ignored=['FAKECODE'] total_discount=30.00% discount_amount=60.00 final_amount=140.00
+2026-08-17 01:39:54 | WARNING | Unknown promo code 'FAKECODE' - ignored
+2026-08-17 01:39:54 | INFO | amount=200.00 category=electronics promos_applied=['SAVE10', 'VIP15'] promos_ignored=['FAKECODE'] total_discount=30.00% discount_amount=60.00 final_amount=140.00
+2026-08-17 01:42:23 | WARNING | Unknown promo code 'FAKECODE' - ignored
+2026-08-17 01:42:23 | INFO | amount=200.00 category=electronics promos_applied=['SAVE10', 'VIP15'] promos_ignored=['FAKECODE'] total_discount=30.00% discount_amount=60.00 final_amount=140.00
+2026-08-17 01:47:46 | WARNING | Unknown promo code 'FAKECODE' - ignored
+2026-08-17 01:47:46 | INFO | amount=200.00 category=electronics promos_applied=['SAVE10', 'VIP15'] promos_ignored=['FAKECODE'] total_discount=30.00% discount_amount=60.00 final_amount=140.00
+2026-08-17 01:51:02 | WARNING | Unknown promo code 'FAKECODE' - ignored
+2026-08-17 01:51:02 | INFO | amount=200.00 category=electronics promos_applied=['SAVE10', 'VIP15'] promos_ignored=['FAKECODE'] total_discount=30.00% discount_amount=60.00 final_amount=140.00
